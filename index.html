@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ReThread | Request an Upcycling Tutorial</title>
+  <style>
+    body{font-family:Arial, sans-serif; margin:0; background:#f6f7f8;}
+    .wrap{max-width:720px; margin:40px auto; padding:18px;}
+    .card{background:#fff; border-radius:16px; padding:20px; border:1px solid #e6e6e6;}
+    h1{margin:0 0 8px;}
+    p{margin:0 0 16px; color:#444;}
+    label{display:block; margin:12px 0 6px; font-weight:600;}
+    input, select, textarea{
+      width:100%; padding:12px; border-radius:12px; border:1px solid #ccc; box-sizing:border-box;
+      font-size:14px; background:#fff;
+    }
+    button{
+      width:100%; margin-top:16px; padding:12px; border-radius:12px; border:0;
+      background:#1f7a3a; color:#fff; font-size:16px; font-weight:700; cursor:pointer;
+    }
+    small{display:block; margin-top:10px; color:#666;}
+    .hp{display:none;}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Request an Upcycling Tutorial</h1>
+      <p>Tell us what you want to make and what you have. We’ll review your request and plan a tutorial.</p>
+        
+      <form action="https://formsubmit.co/fola4280@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="ReThread: Upcycling Tutorial Request" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_template" value="table" />
+        <!-- IMPORTANT: after you deploy, replace this with your real hosted thank-you link -->
+        <input type="hidden" name="_next" value="https://YOUR-SITE-LINK/thank-you.html" />
+
+        <!-- honeypot -->
+        <div class="hp">
+          <label>Leave this empty</label>
+          <input type="text" name="_honey" />
+        </div>
+
+        <label>Your name (optional)</label>
+        <input name="Name" type="text" placeholder="e.g., Meh" />
+
+        <label>Your email (so I can reply)</label>
+        <input name="Reply Email" type="email" required placeholder="you@example.com" />
+
+        <label>Item you want to upcycle</label>
+        <select name="Item Type" required>
+          <option value="">Choose one…</option>
+          <option>T-shirt</option>
+          <option>Jeans</option>
+          <option>Hoodie</option>
+          <option>Dress</option>
+          <option>Skirt</option>
+          <option>Jacket/Coat</option>
+          <option>Other</option>
+        </select>
+
+        <label>What do you want to make?</label>
+        <input name="Goal" type="text" required placeholder="e.g., tote bag, crop top, scrunchie..." />
+
+        <label>Materials you have</label>
+        <input name="Materials Available" type="text" placeholder="needle & thread, scissors, fabric glue, yarn..." />
+
+        <label>Difficulty</label>
+        <select name="Difficulty" required>
+          <option value="">Choose one…</option>
+          <option>Easy</option>
+          <option>Medium</option>
+          <option>Hard</option>
+        </select>
+
+        <label>Extra details</label>
+        <textarea name="Details" rows="5" placeholder="Size, colour, style, any constraints..."></textarea>
+
+        <button type="submit">Send request</button>
+        <small>Requests are sent to the ReThread email for tutorial planning.</small>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
